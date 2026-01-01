@@ -1,0 +1,11 @@
+[project]
+name = "books-api"
+version = "1.0.0"
+description = "使用 Flask 和 SQLite 建立的書籍 REST API"
+requires-python = ">=3.9"
+dependencies = [
+    "flask>=3.0.0",
+]
+
+[project.scripts]
+api = "api:app.run"
